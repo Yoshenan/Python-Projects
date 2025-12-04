@@ -1,0 +1,20 @@
+[
+    {
+        "date": "22/09/2024",
+        "category": "food",
+        "description": "pizza",
+        "amount": 22.9
+    },
+    {
+        "date": "24/09/2025",
+        "category": "cloth",
+        "description": "shirt",
+        "amount": 55.0
+    },
+    {
+        "date": "26/9/2025",
+        "category": "exercise",
+        "description": "Gym membership",
+        "amount": 150.0
+    }
+]
